@@ -254,7 +254,12 @@ This is a streamlined version with essential features:
 - ✅ Roster validation
 - ✅ One-file policy checks
 
-
+**Removed:**
+- ❌ Slack integration
+- ❌ Randomized approval messages
+- ❌ Daily summary reports
+- ❌ Shuffle-bag algorithm
+- ❌ Time-based posting windows
 
 ## License
 
